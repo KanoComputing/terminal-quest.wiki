@@ -34,7 +34,7 @@ class Step1(TerminalLs):
     ]
 ```
 
-For more detailed information about how to create chapters in Terminal Quest, there is some [documentation here]() and the [current list of challenges here](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/challenges).
+For more detailed information about how to create chapters in Terminal Quest, there is some [documentation here](https://github.com/KanoComputing/linux-tutorial/wiki/Terminal-Step-documentation) and the [current list of challenges here](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/challenges).
 
 ## Including colours in text
 
