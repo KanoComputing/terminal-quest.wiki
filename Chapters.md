@@ -69,6 +69,6 @@ So the following string:
 
 will appear as the following:
 
- (put image here)
+[[images/coloured-text.png]]
 
 
