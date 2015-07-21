@@ -1,4 +1,4 @@
-## Game file structure
+## Outline
 
 Terminal Quest works by setting up the desired file structure and then allowing the user to run a limited number of commands on it. 
 
