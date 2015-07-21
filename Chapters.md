@@ -1,5 +1,3 @@
-# Chapters
-
 ## Story
 
 Informally, the story is split into chapters (which are more related to the what was released in a particular update.) The chapters are split into challenges, which is how we measure the user's progress. Within that are classes which I refer to as Steps. These Step classes control the story flow and fine tune behaviour of the app for that particular section of the story.
