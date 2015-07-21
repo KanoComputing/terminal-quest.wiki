@@ -36,11 +36,11 @@ class Step1(Terminal):
 To include colours in the text, a system similar to the system used in make-snake was created.
 Say we want to style the following text:
 
-`"Hello my name is Caroline."`
+`"Hello my name is Caroline"`
 
 An example of how we could style the text is the following:
 
-`"{{rb:Hello my name is Caroline.}}"`
+`"{{rb:Hello my name is}} {{yn:Caroline}}"`
 
 The curly brackets show which text the colour parameters should apply.
 The letters before colon refer the colour and boldness respectively.
@@ -65,7 +65,7 @@ pairs = {
 The bold value can be "b" or "n".
 So the following string:
 
-`"{{rb:Hello my name is}} {{yn:Caroline.}}"`
+`"{{rb:Hello my name is}} {{yn:Caroline}}"`
 
 will appear as the following:
 
