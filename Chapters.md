@@ -1,4 +1,4 @@
-## Story
+## Outline
 
 Informally, the story is split into chapters (which are more related to the what was released in a particular update.)
  
