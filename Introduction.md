@@ -3,17 +3,17 @@
 
 This is the source code for the Terminal Quest app available for Kano OS.
 It is an introduction to terminal commands in the style of a text adventure game.
-A note on the names - the repo, package name and game name are all different as the game name was the last to be thought up. It will be fixed at some point.
+A note on the names - the repo, package name and game name are all different as the game name was the last to be thought up.
 
 # How to install it
 
 ## Kano OS
-linux-story is installed by default on Kano OS.
+linux-story is installed by default on Kano OS, and is provided as a debian package in our repositories. As it has a lot of dependencies from other packages in Kano OS, it is recommended you run it on Kano OS.
 Package name linux-story
 Executable /usr/bin/linux-story-gui
 
-## Other environments
-You can use Kano Dev box
+# How Terminal Quest works
+For a more detailed breakdown, read the development wiki page.
 
 # Options
 
