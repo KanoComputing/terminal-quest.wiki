@@ -1,14 +1,13 @@
 ## Outline
 
-Terminal Quest works by setting up the desired file structure and then allowing the user to run a limited number of commands on it. 
+Terminal Quest works by setting up the desired file structure in the home folder (in the directory .linux-story) and then allowing the user to run a limited number of commands on it.
 
-We set up the file structure in two areas. We allow the user to initialise the Terminal Quest in any challenge they desire, which means we need to initialise the application with the correct file structure.  
+We edit the file structure in two places. We allow the user to initialise the Terminal Quest from any challenge they desire, each of which may need a different file structure. However, there are also times while the user is playing where we need to add or remove files for the purpose of the story (e.g. when the bell rings).
 
 ### Initialising Terminal Quest with the correct file structure
+When starting Terminal Quest from a specific challenge, we use a yaml located at [here](https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yml) to create the correct file system.
 
-We use a yaml located at https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yml to do this.
-
-The id of the file is taken from this list of files. https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/ascii_assets/story_files
+The id of the file is taken from [this directory](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/ascii_assets/story_files), which contains all the ascii art used in the game.
 
 This yaml controls which files are copied across to the filesystem depending from which challenge and step we are launching from.
 
