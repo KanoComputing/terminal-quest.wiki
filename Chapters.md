@@ -10,7 +10,7 @@ Within that are classes which I refer to as Steps. These Step classes control th
 
 To write a step, you need to inherit from a terminal class.
 
-The terminals with commands specified in them are located in [linux_story/story/terminals](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/terminals)  They are structured so for every new command, the user can also use the old commands (so when the user learns nano, they also can use every other command they've learnt.)  The order the commands (we've taught so far) are unlocked is: ls, cat, cd, mv, echo, mkdir, nano.
+The terminals with commands specified in them are located in [linux_story/story/terminals](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/terminals)  They are structured so for every new command, the user can also use the old commands (so when the user learns nano, they also can use every other command they've learnt.)
 
 Say we want to use the most simple terminal, one that only allows the user to use ls.
 
