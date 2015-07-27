@@ -13,7 +13,7 @@ Package name linux-story
 Executable /usr/bin/linux-story-gui
 
 # How Terminal Quest works
-For a more detailed breakdown, read the development wiki page.
+For a more detailed breakdown, read the [development wiki page](https://github.com/KanoComputing/linux-tutorial/wiki/Development).
 
 # Options
 
