@@ -1,4 +1,4 @@
-## Outline
+### Outline
 
 Informally, the story is split into chapters (which are more related to the what was released in a particular update.)
  
@@ -6,7 +6,7 @@ The chapters are split into challenges, which is how we measure the user's progr
 
 Within that are classes which I refer to as Steps. These Step classes control the story flow and fine tune behaviour of the app for that particular section of the story.
 
-## Example step
+### Example step
 
 To write a step, you need to inherit from a terminal class.
 
@@ -36,7 +36,7 @@ class Step1(TerminalLs):
 
 For more detailed information about how to create chapters in Terminal Quest, there is some [documentation here](https://github.com/KanoComputing/linux-tutorial/wiki/Terminal-class-documentation) and the [current list of challenges here](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/challenges).
 
-## Including colours in text
+### Including colours in text
 
 To include colours in the text, a system similar to the system used in Make Snake was created.
 Say we want to style the following text:
