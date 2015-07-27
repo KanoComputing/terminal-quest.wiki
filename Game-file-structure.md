@@ -5,7 +5,7 @@ Terminal Quest works by setting up the desired file structure in the home folder
 We edit the file structure in two places. We allow the user to initialise the Terminal Quest from any challenge they desire, each of which may need a different file structure. However, there are also times while the user is playing where we need to add or remove files for the purpose of the story (e.g. when the bell rings).
 
 ### Initialising Terminal Quest with the correct file structure
-When starting Terminal Quest from a specific challenge, we use a yaml located at [here](https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yml) to create the correct file system.
+When starting Terminal Quest from a specific challenge, we use a yaml located at [here](https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yaml) to create the correct file system.
 
 The id of the file is taken from [this directory](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/ascii_assets/story_files), which contains all the ascii art used in the game.
 
@@ -29,7 +29,7 @@ bed_my-room:
           path: "~/my-house/my-room"
 ```
 
-As used in [default_tree.yml](https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yml#L9-L21)
+As used in [default_tree.yaml](https://github.com/KanoComputing/linux-tutorial/blob/master/linux_story/story/trees/default_trees.yaml#L9-L21)
 
 There are several parameters in the yaml that can be parsed:
 
