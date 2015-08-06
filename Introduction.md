@@ -1,5 +1,5 @@
 
-# linux-tutorial aka Terminal Quest
+# Terminal Quest
 
 This is the source code for the Terminal Quest app available for Kano OS.
 It is an introduction to terminal commands in the style of a text adventure game.
@@ -13,7 +13,7 @@ linux-story is installed by default on Kano OS, and is provided as a debian pack
  - Executable: /usr/bin/linux-story-gui
 
 # How Terminal Quest works
-For a more detailed breakdown, read the [development wiki page](https://github.com/KanoComputing/linux-tutorial/wiki/Development).
+For a more detailed breakdown, read the [development wiki page](https://github.com/KanoComputing/terminal-quest/wiki/Development).
 
 # Options
 
