@@ -1,4 +1,4 @@
-## Story
+### Outline
 
 Informally, the story is split into chapters (which are more related to the what was released in a particular update.)
  
@@ -6,11 +6,11 @@ The chapters are split into challenges, which is how we measure the user's progr
 
 Within that are classes which I refer to as Steps. These Step classes control the story flow and fine tune behaviour of the app for that particular section of the story.
 
-## Example step
+### Example step
 
 To write a step, you need to inherit from a terminal class.
 
-The terminals with commands specified in them are located in [linux_story/story/terminals](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/terminals)  They are structured so for every new command, the user can also use the old commands (so when the user learns nano, they also can use every other command they've learnt.)  The order the commands (we've taught so far) are unlocked is: ls, cat, cd, mv, echo, mkdir, nano.
+The terminals with commands specified in them are located in [linux_story/story/terminals](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/terminals)  They are structured so for every new command, the user can also use the old commands (so when the user learns nano, they also can use every other command they've learnt.)
 
 Say we want to use the most simple terminal, one that only allows the user to use ls.
 
@@ -36,7 +36,7 @@ class Step1(TerminalLs):
 
 For more detailed information about how to create chapters in Terminal Quest, there is some [documentation here](https://github.com/KanoComputing/linux-tutorial/wiki/Terminal-class-documentation) and the [current list of challenges here](https://github.com/KanoComputing/linux-tutorial/tree/master/linux_story/story/challenges).
 
-## Including colours in text
+### Including colours in text
 
 To include colours in the text, a system similar to the system used in Make Snake was created.
 Say we want to style the following text:
