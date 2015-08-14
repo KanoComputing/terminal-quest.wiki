@@ -1,4 +1,4 @@
-Welcome to the linux-tutorial wiki!
+Welcome to the Terminal Quest wiki!
 
 * [Introduction](https://github.com/KanoComputing/linux-tutorial/wiki/Introduction)
 
