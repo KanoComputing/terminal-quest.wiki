@@ -1,13 +1,22 @@
+Terminal Quest is an introduction to terminal commands in the style of a text adventure game.
 
-This is the source code for the Terminal Quest app available for Kano OS.
-It is an introduction to terminal commands in the style of a text adventure game.
+Enter the town of Folderton, a peaceful uneventful town. Until now.
+
+People are going missing, a mysterious bell keeps ringing and you receive notes from an enigmatic stranger. Grab a keyboard and figure out what is going on before it is too late.
+
+The town of Folderton is a filesystem which the user interacts with using Linux commands. By providing an engaging narrative (and heaps and heaps of ascii art), we give a context to commands like ls, cd, mv, cat, nano and echo, and make them easier to remember and understand.
+
 
 ## How to install it
 
 ### Kano OS
-Terminal Quest is installed by default on Kano OS, and is provided as a debian package in our repositories. As it has a lot of dependencies from other packages in Kano OS, it is recommended you run it on Kano OS.
-Package name linux-story
-Executable /usr/bin/linux-story-gui
+
+Terminal Quest is installed by default on Kano OS, and is provided as a debian package in our repositories.
+
+For development, it is recommended that you clone the repo and develop in the home directory on Kano OS, as it has a lot of dependencies from other packages in Kano OS.
+
+Package name: `linux-story` <br>
+Executable: `/usr/bin/linux-story-gui`
 
 ## How Terminal Quest works
 For a more detailed breakdown, read the [development wiki page](https://github.com/KanoComputing/terminal-quest/wiki/Development).
